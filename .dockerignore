@@ -1,0 +1,29 @@
+# Credenciales
+
+.env
+.streamlit/secrets.toml
+
+# Entornos virtuales
+
+.venv/
+venv/
+
+# Archivos temporales de Python
+
+**pycache**/
+_.pyc
+_.pyo
+
+# Git
+
+.git/
+.gitignore
+
+# Archivos del sistema
+
+.DS_Store
+\*.log
+
+# Documentación auxiliar
+
+README.md
